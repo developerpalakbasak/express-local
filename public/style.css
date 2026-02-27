@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  padding: 20px;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 900px;
+  margin: auto;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+h1, h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.upload-section {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+input[type="file"] {
+  margin-bottom: 10px;
+  width: 90%;
+  max-width: 400px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+  margin: 5px 0;
+}
+
+.btn-primary {
+  background: #667eea;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #764ba2;
+}
+
+.btn-download {
+  background: #28a745;
+  color: white;
+}
+
+/* ===========================
+   TABLE RESPONSIVE
+=========================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed; /* Helps shrink long content */
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px 5px;
+  word-wrap: break-word; /* Allow long names to wrap */
+  text-align: left;
+}
+
+th {
+  background: #f4f4f4;
+  font-weight: bold;
+}
+
+tbody tr {
+  transition: background 0.2s;
+}
+
+tbody tr:hover {
+  background: #f9f9f9;
+}
+
+/* WRAP TABLE ON MOBILE */
+.table-wrapper {
+  overflow-x: auto; /* Horizontal scroll only if necessary */
+}
+
+/* MOBILE ADJUSTMENTS */
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  .container {
+    padding: 15px;
+  }
+
+  th, td {
+    font-size: 14px;
+    padding: 6px 4px;
+  }
+
+  input[type="file"] {
+    width: 100%;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
